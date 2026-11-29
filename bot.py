@@ -706,10 +706,10 @@ class MN_Bot(Client):
             file_bytes.name = filename
 
             caption = (
-                f"🎬 <b>{safe_title}</b>\n\n"
+                f"🎬 <i><b>{safe_title}</b></i>\n\n"
                 f"📦 <b>Size:</b> {safe_size}\n"
                 f"📁 <b>Type:</b> Torrent File\n\n"
-                f"#TBL #Torrent"
+                f"#tMv #Torrent #taMilMv"
             )
 
             thumb = (
